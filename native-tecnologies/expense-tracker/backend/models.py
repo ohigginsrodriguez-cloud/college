@@ -1,6 +1,7 @@
-from pydantic import BaseModel
 from datetime import date
 from decimal import Decimal
+
+from pydantic import BaseModel
 
 
 class Expense(BaseModel):
@@ -10,8 +11,10 @@ class Expense(BaseModel):
     category: str
     date: date
 
+
 class ExpensePost(Expense):
     pass
+
 
 class ExpenseGet(Expense):
     expense_id: int
