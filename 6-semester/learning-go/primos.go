@@ -5,7 +5,7 @@ func isPrime(val int) bool {
 		return false
 	}
 
-	for i := 2; i < 2; i++ {
+	for i := 2; i < val; i++ {
 		if val%i == 0 {
 			return false
 		}

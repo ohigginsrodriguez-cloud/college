@@ -5,7 +5,10 @@ import "fmt"
 func main() {
 	var n int
 	fmt.Print("write the n: ")
-	fmt.Scan(&n)
+	if _, err := fmt.Scan(&n); err != nil {
+		fmt.Print("Error trying to read the n")
+		return
+	}
 
 	totalPrime := 0
 	i := 0
