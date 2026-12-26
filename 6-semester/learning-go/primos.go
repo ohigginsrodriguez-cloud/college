@@ -10,6 +10,5 @@ func isPrime(val int) bool {
 			return false
 		}
 	}
-
 	return true
 }

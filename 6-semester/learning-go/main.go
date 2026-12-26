@@ -3,6 +3,11 @@ package main
 import "fmt"
 
 func main() {
+	tryPrims()
+	tryPerfects()
+}
+
+func tryPrims() {
 	var n int
 	fmt.Print("write the n: ")
 	if _, err := fmt.Scan(&n); err != nil {
@@ -10,40 +15,29 @@ func main() {
 		return
 	}
 
-	totalPrime := 0
+	totalPrimes := 0
 	i := 0
 
-	for totalPrime < n {
+	for totalPrimes < n {
 		if isPrime(i) {
-			fmt.Println(i)
-			totalPrime++
+			totalPrimes++
+			fmt.Print(i, " ")
 		}
 		i++
-	} // fmt.Println("hello world")
-	//
-	// esPulpo := true
-	//
-	// if !esPulpo {
-	// 	fmt.Println("get out of here impostor")
-	// 	return
-	// }
-	//
-	// fmt.Println("Hola dios pulpo")
-	//
-	// for i := 0; i < 5; i++ {
-	// 	fmt.Printf("Ierarcion: %d\n", i)
-	// }
-	//
-	// array := []string{"uno", "dos", "tres"}
-	//
-	// for idx, value := range array {
-	// 	fmt.Printf("Clave: %d - Valor: %s\n", (idx + 1), value)
-	// }
-	//
-	// // while
-	// n := 1
-	// for n < 6 {
-	// 	fmt.Printf("Segundo bucle, iteracion: %d\n", n)
-	// 	n++
-	// }
+	}
+	fmt.Println()
+}
+
+func tryPerfects() {
+	perfectsRequired := 3
+	totalPerfects := 0
+	i := 1
+
+	for totalPerfects < perfectsRequired {
+		if isPerfect(i) {
+			fmt.Print(i, " ")
+			totalPerfects++
+		}
+		i++
+	}
 }
