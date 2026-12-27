@@ -1,5 +1,7 @@
 package main
 
+import "fmt"
+
 func isPerfect(val int) bool {
 	total := 0
 	for i := 1; i < val; i++ {
@@ -8,4 +10,18 @@ func isPerfect(val int) bool {
 		}
 	}
 	return val == total
+}
+
+func tryPerfects() {
+	perfectsRequired := 3
+	totalPerfects := 0
+	i := 1
+
+	for totalPerfects < perfectsRequired {
+		if isPerfect(i) {
+			fmt.Print(i, " ")
+			totalPerfects++
+		}
+		i++
+	}
 }
