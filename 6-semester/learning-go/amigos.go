@@ -1,0 +1,34 @@
+package main
+
+import "fmt"
+
+func friends(val int) int {
+	total := 0
+
+	for i := 1; i < val; i++ {
+		if val%i == 0 {
+			total += i
+		}
+	}
+
+	return total
+}
+
+func tryFriends() {
+	var fitstNumber int
+	var secondNumber int
+
+	fmt.Println("=== Friend numbers ===")
+
+	fmt.Print("Write the first number: ")
+	if _, err := fmt.Scan(&fitstNumber); err != nil {
+		fmt.Print("Error trying to read the number")
+		return
+	}
+
+	fmt.Print("\nWrite the second number: ")
+	if _, err := fmt.Scan(&secondNumber); err != nil {
+		fmt.Print("Error trying to read the number")
+		return
+	}
+}
