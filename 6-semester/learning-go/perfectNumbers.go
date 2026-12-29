@@ -13,6 +13,7 @@ func isPerfect(val int) bool {
 }
 
 func tryPerfects() {
+	fmt.Println("\n=== Perfect numbers ===")
 	perfectsRequired := 3
 	totalPerfects := 0
 	i := 1

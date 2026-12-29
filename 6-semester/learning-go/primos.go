@@ -16,6 +16,7 @@ func isPrime(val int) bool {
 }
 
 func tryPrims() {
+	fmt.Println("=== Prime numbers ===")
 	var n int
 	fmt.Print("write the n: ")
 	if _, err := fmt.Scan(&n); err != nil {

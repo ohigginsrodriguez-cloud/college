@@ -18,7 +18,7 @@ func tryFriends() {
 	var fitstNumber int
 	var secondNumber int
 
-	fmt.Println("=== Friend numbers ===")
+	fmt.Println("\n\n=== Friend numbers ===")
 
 	fmt.Print("Write the first number: ")
 	if _, err := fmt.Scan(&fitstNumber); err != nil {
@@ -26,9 +26,15 @@ func tryFriends() {
 		return
 	}
 
-	fmt.Print("\nWrite the second number: ")
+	fmt.Print("Write the second number: ")
 	if _, err := fmt.Scan(&secondNumber); err != nil {
 		fmt.Print("Error trying to read the number")
 		return
 	}
+
+	if friends(fitstNumber) == secondNumber && friends(secondNumber) == fitstNumber {
+		fmt.Print("The numbers are friends\n")
+		return
+	}
+	fmt.Print("Not friends\n")
 }
