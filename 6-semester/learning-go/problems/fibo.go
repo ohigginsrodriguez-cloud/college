@@ -1,4 +1,4 @@
-package main
+package problems
 
 import "fmt"
 
@@ -16,7 +16,7 @@ func fibonacci(n int) {
 	fmt.Println("")
 }
 
-func tryFibonacci() {
+func TryFibonacci() {
 	fmt.Println("\n=== Fibonacci ===")
 	fibonacci(10)
 }

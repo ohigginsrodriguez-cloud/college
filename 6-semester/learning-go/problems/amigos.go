@@ -1,4 +1,4 @@
-package main
+package problems
 
 import "fmt"
 
@@ -14,7 +14,7 @@ func friends(val int) int {
 	return total
 }
 
-func tryFriends() {
+func TryFriends() {
 	var fitstNumber int
 	var secondNumber int
 

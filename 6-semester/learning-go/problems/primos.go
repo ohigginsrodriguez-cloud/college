@@ -1,4 +1,4 @@
-package main
+package problems
 
 import "fmt"
 
@@ -15,8 +15,8 @@ func isPrime(val int) bool {
 	return true
 }
 
-func tryPrims() {
-	fmt.Println("=== Prime numbers ===")
+func TryPrims() {
+	fmt.Println("\n=== Prime numbers ===")
 	var n int
 	fmt.Print("write the n: ")
 	if _, err := fmt.Scan(&n); err != nil {

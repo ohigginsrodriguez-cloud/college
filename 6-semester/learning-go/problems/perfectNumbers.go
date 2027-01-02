@@ -1,4 +1,4 @@
-package main
+package problems
 
 import "fmt"
 
@@ -12,7 +12,7 @@ func isPerfect(val int) bool {
 	return val == total
 }
 
-func tryPerfects() {
+func TryPerfects() {
 	fmt.Println("\n=== Perfect numbers ===")
 	perfectsRequired := 3
 	totalPerfects := 0

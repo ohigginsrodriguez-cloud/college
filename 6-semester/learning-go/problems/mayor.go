@@ -1,4 +1,4 @@
-package main
+package problems
 
 import "fmt"
 
@@ -14,7 +14,7 @@ func mayor(val int) int {
 	return mayor
 }
 
-func tryMayor() {
+func TryMayor() {
 	fmt.Println("\n=== Max digit ===")
 
 	fmt.Println("The max digit in the number is:", mayor(123987))
